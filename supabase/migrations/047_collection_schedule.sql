@@ -131,7 +131,7 @@ BEGIN
       AND l.id <> v_loan_id
       AND l.status = 'ACTIVO'
       AND COALESCE(l.current_balance, 0) > 0
-      AND l.end_date + 7 < COALESCE(
+      AND l.end_date + 7 < COALESCE( 
             NULLIF(p_loan->>'disbursement_date', '')::date,
             (NOW() AT TIME ZONE 'America/Bogota')::date
           )

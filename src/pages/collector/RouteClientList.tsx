@@ -7,6 +7,7 @@ import { arrayMove, SortableContext, sortableKeyboardCoordinates, verticalListSo
 import { restrictToVerticalAxis } from '@dnd-kit/modifiers';
 import toast from 'react-hot-toast';
 import { SortableClientItem } from './SortableClientItem';
+import { GorroNavidad } from '@/components/collector/GorroNavidad';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '@/db/schema';
 import { format } from 'date-fns';
@@ -525,6 +526,7 @@ export function RouteClientList() {
         style={{ bottom: 'calc(6rem + env(safe-area-inset-bottom, 0px))' }}
         className="fixed right-4 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center text-white shadow-lg shadow-brand-500/40 hover:bg-brand-700 active:scale-95 transition-all z-20"
       >
+        <GorroNavidad className="absolute -top-4 -right-1.5 w-9 h-7 rotate-12" />
         <Plus className="w-7 h-7" />
       </NavLink>
     </div>

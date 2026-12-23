@@ -8,6 +8,7 @@ import { format } from 'date-fns';
 import { useAuthStore } from '@/stores/authStore';
 import { ReleaseNotesModal } from '@/components/collector/ReleaseNotesModal';
 import { RELEASE_NOTES, hasSeenReleaseNotes, markReleaseNotesSeen } from '@/lib/releaseNotes';
+import { GorroNavidad } from '@/components/collector/GorroNavidad';
 
 export function CollectorLayout() {
   const { pathname } = useLocation();
@@ -82,7 +83,8 @@ export function CollectorLayout() {
                 }
               >
                 {item.primary ? (
-                  <div className="bg-brand-600 text-white rounded-full p-4 shadow-lg shadow-brand-500/30">
+                  <div className="relative bg-brand-600 text-white rounded-full p-4 shadow-lg shadow-brand-500/30">
+                    <GorroNavidad className="absolute -top-4 -right-2 w-9 h-7 rotate-12" />
                     <item.icon className="w-6 h-6" />
                   </div>
                 ) : (
