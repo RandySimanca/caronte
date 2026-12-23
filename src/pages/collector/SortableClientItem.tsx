@@ -6,6 +6,7 @@ import { formatCurrency, cn } from '@/lib/utils';
 import { expiredLabel } from '@/lib/expiredLoan';
 import { weekdayShort, weekdayStyle } from '@/lib/collectionSchedule';
 import { InsigniaEspera } from '@/components/collector/BannerEsperas';
+import { AvatarSanta } from '@/components/collector/AvatarSanta'; // [NAVIDAD]
 
 export function SortableClientItem({ client, isReordering, position, onMoveTo, espera }: { client: any, isReordering: boolean, position?: number, onMoveTo?: (clientId: string) => void, espera?: { hasta: number } }) {
   const {
@@ -83,9 +84,13 @@ export function SortableClientItem({ client, isReordering, position, onMoveTo, e
           {client.avatarUrl ? (
             <img src={client.avatarUrl} alt={client.full_name} className="w-full h-full object-cover" />
           ) : (
-            <div className="w-full h-full bg-slate-200 flex items-center justify-center text-slate-400">
-              <User className="w-6 h-6" />
-            </div>
+            <>
+              {/* [NAVIDAD] Para volver a la normalidad, comenta AvatarSanta y descomenta el bloque de abajo */}
+              <AvatarSanta />
+              {/* <div className="w-full h-full bg-slate-200 flex items-center justify-center text-slate-400">
+                <User className="w-6 h-6" />
+              </div> */}
+            </>
           )}
         </div>
         {client.status === 'GANADOR' && (

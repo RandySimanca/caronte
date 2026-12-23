@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { ArrowLeft, Edit, CheckCircle2, CheckCircle, Trophy, Ticket, MessageCircle, Calendar } from 'lucide-react';
 import { useNavigate, useParams, NavLink } from 'react-router-dom';
+import { AvatarSanta } from '@/components/collector/AvatarSanta'; // [NAVIDAD]
 import { PaymentConfirmationModal } from '@/components/payments/PaymentConfirmationModal';
 import { CollectorPaymentCardModal } from '@/components/payments/CollectorPaymentCardModal';
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -407,9 +408,15 @@ export function ClientDetailPage() {
           {client.photo_face_url ? (
             <img src={client.photo_face_url} alt={client.full_name} className="w-16 h-16 rounded-full border border-slate-200 mr-4 object-cover" />
           ) : (
-            <div className="w-16 h-16 rounded-full bg-slate-200 border border-slate-200 mr-4 flex items-center justify-center text-slate-500 text-2xl font-bold">
-              {client.full_name.charAt(0).toUpperCase()}
-            </div>
+            <>
+              {/* [NAVIDAD] Para volver a la normalidad, comenta este div y descomenta el bloque de abajo */}
+              <div className="w-16 h-16 rounded-full border border-slate-200 mr-4 overflow-hidden shrink-0">
+                <AvatarSanta />
+              </div>
+              {/* <div className="w-16 h-16 rounded-full bg-slate-200 border border-slate-200 mr-4 flex items-center justify-center text-slate-500 text-2xl font-bold">
+                {client.full_name.charAt(0).toUpperCase()}
+              </div> */}
+            </>
           )}
           <div>
             <h2 className="text-lg font-bold text-slate-900 leading-tight">{client.full_name}</h2>
