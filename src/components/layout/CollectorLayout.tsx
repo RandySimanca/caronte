@@ -84,7 +84,7 @@ export function CollectorLayout() {
               >
                 {item.primary ? (
                   <div className="relative bg-brand-600 text-white rounded-full p-4 shadow-lg shadow-brand-500/30">
-                    <GorroNavidad className="absolute -top-4 -right-2 w-9 h-7 rotate-12" />
+                    <GorroNavidad className="absolute -top-6 left-1/2 -translate-x-[44%] w-[68px] h-[54px] rotate-6" />
                     <item.icon className="w-6 h-6" />
                   </div>
                 ) : (

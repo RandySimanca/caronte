@@ -526,7 +526,7 @@ export function RouteClientList() {
         style={{ bottom: 'calc(6rem + env(safe-area-inset-bottom, 0px))' }}
         className="fixed right-4 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center text-white shadow-lg shadow-brand-500/40 hover:bg-brand-700 active:scale-95 transition-all z-20"
       >
-        <GorroNavidad className="absolute -top-4 -right-1.5 w-9 h-7 rotate-12" />
+        <GorroNavidad className="absolute -top-6 left-1/2 -translate-x-[44%] w-[68px] h-[54px] rotate-6" />
         <Plus className="w-7 h-7" />
       </NavLink>
     </div>
